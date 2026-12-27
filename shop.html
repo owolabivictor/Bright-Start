@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shop | Bright Start</title>
+    <meta
+      name="description"
+      content="Shop back-to-school essentials at Bright Start."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="shop.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <button id="theme-switch">
+      <i class="fa-solid fa-moon"></i>
+    </button>
+    <header class="site-header">
+      <div class="wrap">
+        <div class="header-row">
+          <a href="index.html" class="logo" aria-label="Bright Start home"
+            >Bright <span>Start</span></a
+          >
+          <nav class="nav" aria-label="Main">
+            <a class="nav-link" href="shop.html">Shop</a>
+            <a class="nav-link" href="#featured">Featured</a>
+            <a class="nav-link" href="#contact">Contact</a>
+            <a
+              class="btn btn-primary"
+              href="https://wa.me/234XXXXXXXXXX"
+              target="_blank"
+              rel="noopener"
+              >Order on WhatsApp</a
+            >
+          </nav>
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-expanded="false"
+            aria-controls="mobileNav"
+          >
+            Menu
+          </button>
+        </div>
+        <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+          <a href="shop.html">Shop</a>
+          <a href="#featured">Featured</a>
+          <a href="#contact">Contact</a>
+          <a
+            class="btn btn-primary"
+            href="https://wa.me/234XXXXXXXXXX"
+            target="_blank"
+            rel="noopener"
+            >Order on WhatsApp</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main id="shop">
+      <section
+        class="shop-section"
+        id="shop-products"
+        aria-labelledby="shop-title"
+      >
+        <div class="wrapper">
+          <div class="shop-header">
+            <h1 id="shop-title">Back-to-school shop</h1>
+            <p id="shop-description">
+              Browse bags, books, stationery and lunch gear for the new term.
+            </p>
+          </div>
+
+          <div class="product-search" role="search">
+            <label class="product-search-label" for="product-search">
+              Search products
+            </label>
+            <input
+              class="product-search-input"
+              id="product-search"
+              type="search"
+              placeholder="Search bags, books, stationery..."
+            />
+          </div>
+
+          <p class="products-error" id="products-error">
+            Unable to load products.
+            <button class="try-again-btn">Try again!</button>
+          </p>
+
+          <div class="empty-product" id="empty-product">
+            <h2></h2>
+            <p></p>
+          </div>
+
+          <p class="visually-hidden" id="products-loading" role="status" hidden>
+            Loading products...
+          </p>
+
+          <div
+            class="products-grid"
+            id="products-grid"
+            aria-live="polite"
+          ></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/nav.js"></script>
+    <script src="js/toggle-theme.js"></script>
+    <script src="js/shop.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "name": "Primary School Backpack",
+    "category": "Bags",
+    "description": "A lightweight, durable backpack with padded straps for primary school children.",
+    "price": 8500,
+    "currency": "NGN",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=900&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Secondary School Backpack",
+    "category": "Bags",
+    "description": "A spacious school backpack with compartments for books, stationery and a laptop.",
+    "price": 12500,
+    "currency": "NGN",
+    "image": "https://images.unsplash.com/photo-1588072432836-e10032774350?w=900&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Insulated Lunch Bag",
+    "category": "Bags",
+    "description": "A compact insulated lunch bag that keeps meals fresh throughout the school day.",
+    "price": 5500,
+    "currency": "NGN",
+    "image": "https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=900&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Pencil Case",
+    "category": "Bags",
+    "description": "A zippered pencil case with enough space for pens, pencils and a small eraser.",
+    "price": 2200,
+    "currency": "NGN",
+    "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=900&q=80"
+  },
+  {
+    "id": 5,
+    "name": "64-Page Exercise Book",
+    "category": "Books and paper",
+    "description": "A durable 64-page exercise book for classwork and homework.",
+    "price": 650,
+    "currency": "NGN",
+    "image": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=900&q=80"
+  },
+  {
+    "id": 6,
+    "name": "A4 Notebook",
+    "category": "Books and paper",
+    "description": "An A4 notebook suitable for notes, assignments and subject exercises.",
+    "price": 1200,
+    "currency": "NGN",
+    "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=900&q=80"
+  },
+  {
+    "id": 7,
+    "name": "Drawing Book",
+    "category": "Books and paper",
+    "description": "A quality drawing book with clean pages for art and creative work.",
+    "price": 1800,
+    "currency": "NGN",
+    "image": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=900&q=80"
+  },
+  {
+    "id": 8,
+    "name": "Graph Book",
+    "category": "Books and paper",
+    "description": "A graph-ruled book for mathematics, science and technical drawings.",
+    "price": 900,
+    "currency": "NGN",
+    "image": "https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=900&q=80"
+  },
+  {
+    "id": 9,
+    "name": "Ballpoint Pen Pack",
+    "category": "Stationery",
+    "description": "A pack of smooth-writing blue ballpoint pens for schoolwork.",
+    "price": 1500,
+    "currency": "NGN",
+    "image": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=900&q=80"
+  },
+  {
+    "id": 10,
+    "name": "HB Pencil Set",
+    "category": "Stationery",
+    "description": "A set of durable HB pencils for writing and everyday classroom use.",
+    "price": 1300,
+    "currency": "NGN",
+    "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=900&q=80"
+  },
+  {
+    "id": 11,
+    "name": "Crayon Set",
+    "category": "Stationery",
+    "description": "A colorful 24-piece crayon set for primary school art activities.",
+    "price": 2800,
+    "currency": "NGN",
+    "image": "https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=900&q=80"
+  },
+  {
+    "id": 12,
+    "name": "Geometry Set",
+    "category": "Stationery",
+    "description": "A complete geometry set with ruler, compass, protractor and set squares.",
+    "price": 3500,
+    "currency": "NGN",
+    "image": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=900&q=80"
+  },
+  {
+    "id": 13,
+    "name": "Lunch Box",
+    "category": "Lunch and water",
+    "description": "A secure school lunch box with separate compartments for meals and snacks.",
+    "price": 4800,
+    "currency": "NGN",
+    "image": "https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=900&q=80"
+  },
+  {
+    "id": 14,
+    "name": "Insulated Food Flask",
+    "category": "Lunch and water",
+    "description": "A food flask that keeps lunch warm and ready to eat at school.",
+    "price": 6500,
+    "currency": "NGN",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=900&q=80"
+  },
+  {
+    "id": 15,
+    "name": "School Water Bottle",
+    "category": "Lunch and water",
+    "description": "A reusable water bottle designed for easy use in a school bag.",
+    "price": 3000,
+    "currency": "NGN",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=900&q=80"
+  }
+]
