@@ -2,12 +2,28 @@ const productsGrid = document.getElementById("products-grid");
 const productSearch = document.getElementById("product-search");
 const tryAgainBtn = document.querySelector(".try-again-btn");
 const productsLoading = document.getElementById("products-loading");
+const cartNumber = document.querySelector(".cart-number");
 
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+function saveCart() {
+  localStorage.setItem("cart", JSON.stringify(cart));
+}
+
+function updateCartNumber() {
+  const total = cart.reduce((sum, item) => sum + item.quantity, 0);
+  cartNumber.textContent = total;
+}
+
+const priceFormatter = new Intl.NumberFormat("en-NG", {
+  style: "currency",
+  currency: "NGN",
+});
 // Get the products from database and call function to display it
 async function loadProducts(search = "") {
   try {
     showSkeletons();
-    const response = await fetch("data.json");
+    const response = await fetch("../data.json");
 
     if (!response.ok) {
       throw new Error(`Unable to load products: ${response.status}`);
@@ -51,11 +67,6 @@ async function loadProducts(search = "") {
 
 //Display products to page
 function renderProducts(products) {
-  const priceFormatter = new Intl.NumberFormat("en-NG", {
-    style: "currency",
-    currency: "NGN",
-  });
-
   productsGrid.innerHTML = "";
 
   products.forEach((product) => {
@@ -71,14 +82,49 @@ function renderProducts(products) {
         <h2 class="product-name">${product.name}</h2>
         <p class="product-description">${product.description}</p>
         <p class="product-price">${priceFormatter.format(product.price)}</p>
-        <a class="product-order-button" href="https://wa.me/234XXXXXXXXXX?text=${encodeURIComponent(
-          `Hello, I would like to order ${product.name}.`,
-        )}" target="_blank" rel="noopener">Order on WhatsApp</a>
+        <button class="product-order-button" type="button" data-id="${product.id}">Add to Cart</button>
       </div>
     `;
 
     productsGrid.appendChild(article);
   });
+}
+
+productsGrid.addEventListener("click", (event) => {
+  const button = event.target.closest(".product-order-button[data-id]");
+  if (!button || !productsGrid.contains(button)) {
+    return;
+  }
+
+  addToCart(Number(button.dataset.id), button);
+});
+
+//Add to cart functionality
+function addToCart(id, button) {
+  const item = cart.find((item) => item.id === id);
+
+  if (item) {
+    item.quantity++;
+  } else {
+    cart.push({ id: id, quantity: 1 });
+  }
+
+  saveCart();
+  updateCartNumber();
+  showAdded(button);
+}
+
+// Show added to cart animation
+function showAdded(button) {
+  clearTimeout(button.resetTimer);
+
+  button.innerHTML = '<span class="added-check">✓</span> Added';
+  button.classList.add("added");
+
+  button.resetTimer = setTimeout(() => {
+    button.textContent = "Add to Cart";
+    button.classList.remove("added");
+  }, 1200);
 }
 
 //Show placeholder cards while products load
@@ -106,6 +152,7 @@ function showSkeletons(count = 6) {
 }
 
 loadProducts();
+updateCartNumber();
 
 //Handle product search
 productSearch.addEventListener("input", () => {
@@ -115,7 +162,6 @@ productSearch.addEventListener("input", () => {
 
 //Reload products
 tryAgainBtn.addEventListener("click", () => {
-  showSkeletons();
   loadProducts();
   document.getElementById("product-error").style.display = "none";
 });

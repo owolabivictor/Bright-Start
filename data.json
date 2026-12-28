@@ -51,6 +51,7 @@
     "description": "An A4 notebook suitable for notes, assignments and subject exercises.",
     "price": 1200,
     "currency": "NGN",
+
     "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=900&q=80"
   },
   {
@@ -78,6 +79,7 @@
     "description": "A pack of smooth-writing blue ballpoint pens for schoolwork.",
     "price": 1500,
     "currency": "NGN",
+
     "image": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=900&q=80"
   },
   {
@@ -87,6 +89,7 @@
     "description": "A set of durable HB pencils for writing and everyday classroom use.",
     "price": 1300,
     "currency": "NGN",
+
     "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=900&q=80"
   },
   {
@@ -96,6 +99,7 @@
     "description": "A colorful 24-piece crayon set for primary school art activities.",
     "price": 2800,
     "currency": "NGN",
+
     "image": "https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=900&q=80"
   },
   {
@@ -105,6 +109,7 @@
     "description": "A complete geometry set with ruler, compass, protractor and set squares.",
     "price": 3500,
     "currency": "NGN",
+
     "image": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=900&q=80"
   },
   {
@@ -114,6 +119,7 @@
     "description": "A secure school lunch box with separate compartments for meals and snacks.",
     "price": 4800,
     "currency": "NGN",
+
     "image": "https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=900&q=80"
   },
   {
@@ -123,6 +129,7 @@
     "description": "A food flask that keeps lunch warm and ready to eat at school.",
     "price": 6500,
     "currency": "NGN",
+
     "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=900&q=80"
   },
   {
@@ -132,6 +139,7 @@
     "description": "A reusable water bottle designed for easy use in a school bag.",
     "price": 3000,
     "currency": "NGN",
+
     "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=900&q=80"
   }
 ]

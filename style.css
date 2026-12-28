@@ -6,8 +6,6 @@
   --rule: #cfd9f2; /* ruled-line blue */
   --graphite: #3a3f52; /* body text */
   --mint: #dff4ea;
-  --blush: #fde4ea;
-  --sky: #dce9ff;
   --sun: #fff1c2;
   --surface: #fff; /* card backgrounds */
   --theme-switch: #fff;
@@ -24,9 +22,7 @@
   --paper: #11142a;
   --rule: #2a3156;
   --graphite: #c9cfe6;
-  --mint: #1b3a30;
-  --blush: #3d2230;
-  --sky: #1f2f55;
+  --mint: #1a1f3d;
   --sun: #3d3516;
   --surface: #1a1f3d;
   --on-ink: #0f1635;
@@ -102,7 +98,7 @@ p {
 }
 
 .wrap {
-  width: min(100% - 2.5rem, var(--wrap));
+  width: min(100% - 2.3rem, var(--wrap));
   margin-inline: auto;
 }
 
@@ -117,7 +113,7 @@ p {
   justify-content: center;
   gap: 0.5rem;
   font: 600 1rem var(--font-body);
-  padding: 0.85rem 1.4rem;
+  padding: 0.7rem 1.4rem;
   border-radius: 999px;
   border: 2px solid var(--ink);
   text-decoration: none;
@@ -401,15 +397,6 @@ p {
 .cat.mint {
   background: var(--mint);
 }
-.cat.blush {
-  background: var(--blush);
-}
-.cat.sky {
-  background: var(--sky);
-}
-.cat.sun {
-  background: var(--sun);
-}
 
 /* Why us */
 .why {
@@ -508,5 +495,4 @@ p {
   .cat-grid {
     grid-template-columns: repeat(4, 1fr);
   }
-
 }

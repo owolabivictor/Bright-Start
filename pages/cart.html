@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Your cart | Bright Start</title>
+    <meta
+      name="description"
+      content="Review the school supplies in your Bright Start cart."
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="../styles/cart.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <button id="theme-switch">
+      <i class="fa-solid fa-moon"></i>
+    </button>
+
+    <header class="site-header">
+      <div class="wrap">
+        <div class="header-row">
+          <a href="/index.html" class="logo"> Bright <span>Start</span> </a>
+          <nav class="nav">
+            <a class="nav-link" href="shop.html">Shop</a>
+            <a class="nav-link" href="/index.html#shop">Categories</a>
+            <a class="nav-link" href="/index.html#contact">Contact</a>
+          </nav>
+
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-expanded="false"
+            aria-controls="mobileNav"
+          >
+            Menu
+          </button>
+        </div>
+        <nav class="mobile-nav" id="mobileNav">
+          <a href="shop.html">Shop</a>
+          <a href="../index.html#shop">Categories</a>
+          <a href="../index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="cart-page">
+      <section class="section">
+        <div class="wrap">
+          <header class="cart-intro">
+            <h1 id="cart-title">Your shopping cart</h1>
+          </header>
+
+          <div class="cart-layout">
+            <section class="cart-panel">
+              <div class="cart-panel-heading">
+                <h2 id="cart-items-title">Cart items</h2>
+                <span class="cart-items-count" id="cart-items-count"
+                  >0 items</span
+                >
+              </div>
+
+              <div class="cart-items" id="cart-items">
+                <div id="cart-list"></div>
+                <div class="cart-empty" id="cart-empty">
+                  <span class="cart-empty-icon">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                  </span>
+                  <h3>Your cart is empty</h3>
+                  <p>
+                    Find the bags, books, and stationery your student needs for
+                    the new term.
+                  </p>
+                  <a class="btn btn-primary" href="shop.html"
+                    >Browse the shop</a
+                  >
+                </div>
+              </div>
+            </section>
+
+            <aside class="cart-summary">
+              <h2 id="summary-title">Order summary</h2>
+              <div class="summary-row">
+                <span>Items</span>
+                <span id="summary-item-count">0</span>
+              </div>
+              <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="summary-subtotal">₦0</span>
+              </div>
+              <div class="summary-row summary-total">
+                <span>Total</span>
+                <span id="summary-total">₦0</span>
+              </div>
+
+              <button class="cart-checkout-button" type="button" disabled>
+                Continue to checkout
+              </button>
+              <p class="cart-summary-note">
+                Delivery details are confirmed when you place your order.
+              </p>
+              <a class="cart-continue-link" href="shop.html"
+                >Continue shopping</a
+              >
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="../js/nav.js"></script>
+    <script src="../js/toggle-theme.js"></script>
+    <script type="module" src="../js/cart.js"></script>
+  </body>
+</html>

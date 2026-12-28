@@ -8,8 +8,8 @@
       name="description"
       content="Shop back-to-school essentials at Bright Start."
     />
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="shop.css" />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="../styles/shop.css" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -33,34 +33,34 @@
     <header class="site-header">
       <div class="wrap">
         <div class="header-row">
-          <a href="index.html" class="logo" aria-label="Bright Start home"
+          <a href="../index.html" class="logo" aria-label="Bright Start home"
             >Bright <span>Start</span></a
           >
           <nav class="nav" aria-label="Main">
             <a class="nav-link" href="shop.html">Shop</a>
-            <a class="nav-link" href="#featured">Featured</a>
-            <a class="nav-link" href="#contact">Contact</a>
-            <a
-              class="btn btn-primary"
-              href="https://wa.me/234XXXXXXXXXX"
-              target="_blank"
-              rel="noopener"
-              >Order on WhatsApp</a
-            >
+            <a class="nav-link" href="../index.html#shop">Categories</a>
+            <a class="nav-link" href="../index.html#contact">Contact</a>
           </nav>
-          <button
-            class="menu-toggle"
-            id="menuToggle"
-            aria-expanded="false"
-            aria-controls="mobileNav"
-          >
-            Menu
-          </button>
+
+          <div class="menu-cart">
+            <a href="cart.html" id="cart-icon">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span class="cart-number">0</span>
+            </a>
+            <button
+              class="menu-toggle"
+              id="menuToggle"
+              aria-expanded="false"
+              aria-controls="mobileNav"
+            >
+              Menu
+            </button>
+          </div>
         </div>
         <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
           <a href="shop.html">Shop</a>
-          <a href="#featured">Featured</a>
-          <a href="#contact">Contact</a>
+          <a href="../index.html#shop">Categories</a>
+          <a href="../index.html#contact">Contact</a>
           <a
             class="btn btn-primary"
             href="https://wa.me/234XXXXXXXXXX"
@@ -81,9 +81,6 @@
         <div class="wrapper">
           <div class="shop-header">
             <h1 id="shop-title">Back-to-school shop</h1>
-            <p id="shop-description">
-              Browse bags, books, stationery and lunch gear for the new term.
-            </p>
           </div>
 
           <div class="product-search" role="search">
@@ -108,10 +105,6 @@
             <p></p>
           </div>
 
-          <p class="visually-hidden" id="products-loading" role="status" hidden>
-            Loading products...
-          </p>
-
           <div
             class="products-grid"
             id="products-grid"
@@ -120,9 +113,8 @@
         </div>
       </section>
     </main>
-
-    <script src="js/nav.js"></script>
-    <script src="js/toggle-theme.js"></script>
-    <script src="js/shop.js" defer></script>
+    <script src="/js/nav.js"></script>
+    <script src="/js/toggle-theme.js"></script>
+    <script src="/js/shop.js" defer></script>
   </body>
 </html>
