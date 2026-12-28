@@ -148,8 +148,8 @@ p {
   background-color: var(--theme-switch);
   border: 2px solid var(--ink);
   border-radius: 50%;
-  bottom: 40px;
-  right: 30px;
+  bottom: 25px;
+  right: 20px;
   z-index: 999;
   padding: 0;
   display: flex;
@@ -435,7 +435,7 @@ p {
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--rule);
-  padding-block: 2.5rem;
+  padding: 2.5rem 0 1.2rem;
   font-size: 0.95rem;
 }
 .footer-row {
