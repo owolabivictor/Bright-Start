@@ -171,6 +171,7 @@ p {
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--rule);
 }
+
 .header-row {
   display: flex;
   align-items: center;
@@ -178,6 +179,7 @@ p {
   min-height: 68px;
   gap: 1rem;
 }
+
 .logo {
   font-family: var(--font-display);
   font-weight: 800;
@@ -186,6 +188,7 @@ p {
   text-decoration: none;
   letter-spacing: -0.03em;
 }
+
 .logo span {
   background: linear-gradient(transparent 80%, var(--pencil) 80%);
 }

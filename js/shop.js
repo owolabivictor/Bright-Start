@@ -3,8 +3,13 @@ const productSearch = document.getElementById("product-search");
 const tryAgainBtn = document.querySelector(".try-again-btn");
 const productsLoading = document.getElementById("products-loading");
 const cartNumber = document.querySelector(".cart-number");
+const sheet = document.getElementById("product-sheet");
+const sheetOverlay = document.getElementById("sheet-overlay");
+const sheetBody = document.getElementById("sheet-body");
 
 let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+let allProducts = [];
 
 function saveCart() {
   localStorage.setItem("cart", JSON.stringify(cart));
@@ -30,6 +35,8 @@ async function loadProducts(search = "") {
     }
 
     const products = await response.json();
+    allProducts = products;
+
     if (search.trim() !== "") {
       const term = search.trim().toLowerCase();
 
@@ -181,3 +188,50 @@ function hideEmptyState() {
   const emptyProduct = document.getElementById("empty-product");
   emptyProduct.style.display = "none";
 }
+
+//View Product details
+function openSheet(product) {
+  sheetBody.innerHTML = `
+    <img class="sheet-image" src="${product.image}" alt="${product.name}">
+    <div class="sheet-details">
+      <p class="sheet-category">${product.category}</p>
+      <h2 class="sheet-name">${product.name}</h2>
+      <p class="sheet-price">${priceFormatter.format(product.price)}</p>
+      
+      <p class="sheet-description">${product.description}</p>
+      
+      <div class="sheet-bar">
+        <button class="product-order-button sheet-add" onclick="addToCart(${product.id}, this)">Add to Cart</button>
+        <button type="button" class="sheet-close" id="sheet-close" onclick="closeSheet()">
+          Close
+        </button>
+      </div>
+    </div>
+  `;
+
+  sheet.classList.add("open");
+  sheetOverlay.classList.add("open");
+  document.body.classList.add("no-scroll");
+}
+
+// Close product details
+function closeSheet() {
+  sheet.classList.remove("open");
+  sheetOverlay.classList.remove("open");
+  document.body.classList.remove("no-scroll");
+}
+
+// Detect product clicked
+productsGrid.addEventListener("click", (event) => {
+  if (event.target.closest(".product-order-button")) return;
+
+  const card = event.target.closest(".product-card");
+  if (!card || card.classList.contains("product-skeleton")) return;
+
+  const id = Number(card.id.replace("product-", ""));
+  const product = allProducts.find((p) => p.id === id);
+
+  if (product) openSheet(product);
+});
+
+sheetOverlay.addEventListener("click", closeSheet);
