@@ -502,8 +502,7 @@
     font-size: 0.9rem;
   }
 
-  .product-order-button,
-  .sheet-close {
+  .product-order-button:not(.sheet-add) {
     width: 100%;
     padding: 0.5rem 0.4rem;
     font-size: 0.8rem;
