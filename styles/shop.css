@@ -12,7 +12,7 @@
 }
 
 .wrapper {
-  width: min(100% - 2.5rem, 1400px);
+  width: min(100% - 1.5rem, 1400px);
   margin-inline: auto;
 }
 
@@ -44,7 +44,7 @@
   left: 50%;
   transform: translateX(-50%);
   font-size: 13px;
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: inherit;
   color: var(--ink);
 }
 
@@ -83,7 +83,7 @@
 
 .products-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem;
 }
 
@@ -113,10 +113,6 @@
   flex: 1;
   flex-direction: column;
   padding: 1rem;
-}
-
-.product-skeleton .product-image {
-  background: var(--rule);
 }
 
 .product-skeleton .product-details {
@@ -301,12 +297,6 @@
   transform: translateY(1px);
 }
 
-@media (min-width: 640px) {
-  .products-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
 @media (min-width: 900px) {
   .products-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -319,8 +309,59 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .skeleton-block {
-    animation: none;
+@media (max-width: 639px) {
+  .products-grid {
+    gap: 0.6rem;
+  }
+
+  .product-image {
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  .product-details {
+    padding: 0.6rem;
+  }
+
+  .product-category {
+    margin-bottom: 0.3rem;
+    font-size: 0.55rem;
+    letter-spacing: 0.05em;
+  }
+
+  .product-name {
+    margin-bottom: 0.3rem;
+    font-size: 0.95rem;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+  }
+
+  .product-description {
+    flex: none;
+    line-height: 1.4;
+    max-height: 2.8em;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+  }
+
+  .product-price {
+    margin: auto 0 0.6rem;
+    font-size: 0.7rem;
+  }
+
+  .product-order-button {
+    width: 100%;
+    padding: 0.45rem 0.4rem;
+    font-size: 0.9rem;
+  }
+
+  .skeleton-button {
+    height: 2.4rem;
   }
 }
